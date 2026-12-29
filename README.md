@@ -14,6 +14,6 @@ So I build my way out of it.
 <a href="https://www.linkedin.com/in/rehan-jetha/"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" width="40" height="40"/></a>&nbsp;&nbsp;<a href="https://rehanjetha.com"><img src="./assets/icons/website.svg" alt="Website" width="40" height="40"/></a>
 
 [View my résumé](./Jetha_Rehan_Resume_Website.pdf)<br/>
-Open to **Summer 2027 internships** in hardware test, validation or embedded systems.
+Open to Summer 2027 internships in hardware test, validation or embedded systems.
 
 </div>
