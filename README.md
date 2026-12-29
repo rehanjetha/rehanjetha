@@ -9,7 +9,7 @@
 My projects start with something that bugs me.<br/>
 So I build my way out of it.
 
-I’m a second-year Electrical Engineering student at York University looking for a **Summer 2027 internship in hardware test, validation or embedded systems**.
+Open to **Summer 2027 internships** in hardware test, validation or embedded systems.
 
 **Usually in:** Python, C++, Swift, JavaScript, Java · ESP32 + Arduino
 
